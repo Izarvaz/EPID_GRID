@@ -285,7 +285,7 @@ def generate_grid():
     )
 
     progress.setWindowTitle("Создание сетки")
-    progress.setWindowModality(Qt.WindowModal)
+    progress.setWindowModality(Qt.WindowModality.WindowModal)
     progress.setMinimumDuration(0)
     progress.setAutoClose(False)
     progress.setAutoReset(False)
